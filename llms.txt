@@ -4,6 +4,7 @@ The ozbabynames package provides the dataset `ozbabynames`. This
 contains popular Australian baby names by sex, state and year.
 
 ``` r
+
 library(ozbabynames)
 head(ozbabynames)
 #>   year           state    sex      name count
@@ -20,12 +21,14 @@ head(ozbabynames)
 You can install the development version of ozbabynames from github:
 
 ``` r
+
 install_github("robjhyndman/ozbabynames")
 ```
 
 The CRAN version can be installed using:
 
 ``` r
+
 install.packages("ozbabynames")
 ```
 
@@ -51,6 +54,7 @@ install.packages("ozbabynames")
 ## Example usage
 
 ``` r
+
 library(ggplot2)
 library(dplyr)
 
@@ -86,6 +90,7 @@ And let’s look at the popularity of the package author names, “Rob”,
 “Mitchell”, “Nicholas”, and “Jessie”, as well as some similar names.
 
 ``` r
+
 author_names <- c("Robin", "Robert", "Mitchell", "Nicholas", "Jessie", "Jessica")
 
 ozbabynames |>
@@ -110,6 +115,7 @@ ozbabynames |>
 And let’s see that animated
 
 ``` r
+
 library(gganimate)
 
 ozbabynames |>

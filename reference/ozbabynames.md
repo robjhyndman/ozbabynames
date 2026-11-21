@@ -61,8 +61,11 @@ ozbabynames |>
   ylab("Count") +
   xlab("Name") +
   ggtitle("Top ten male and female names in 2016")
-#> `summarise()` has grouped output by 'sex'. You can override using the `.groups`
-#> argument.
+#> `summarise()` has regrouped the output.
+#> ℹ Summaries were computed grouped by sex and name.
+#> ℹ Output is grouped by sex.
+#> ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+#> ℹ Use `summarise(.by = c(sex, name))` for per-operation grouping
+#>   (`?dplyr::dplyr_by`) instead.
 #> Selecting by count
-
 ```
